@@ -68,3 +68,10 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+## Development log
+
+### 2026-05-15
+- Simplify the lint rule so the slow path is only taken when it is needed.
+- Hoist the date formatting so a failure names the thing that actually failed.
+- Harden the log line so a stale cache cannot outlive its source.
