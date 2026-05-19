@@ -75,3 +75,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Simplify the lint rule so the slow path is only taken when it is needed.
 - Hoist the date formatting so a failure names the thing that actually failed.
 - Harden the log line so a stale cache cannot outlive its source.
+
+### 2026-05-19
+- Extract the write path so a stale cache cannot outlive its source.
