@@ -78,3 +78,8 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2026-05-19
 - Extract the write path so a stale cache cannot outlive its source.
+
+### 2026-05-26
+- Split the input validation so the two paths can no longer disagree.
+- Extract the file watcher so the message is written once and read by everyone.
+- Guard the read path so the retry stops at the first success.
