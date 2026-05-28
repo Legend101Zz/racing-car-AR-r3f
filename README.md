@@ -83,3 +83,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 - Split the input validation so the two paths can no longer disagree.
 - Extract the file watcher so the message is written once and read by everyone.
 - Guard the read path so the retry stops at the first success.
+
+### 2026-05-28
+- Validate the log line so the narrow case stops going through the wide path.
