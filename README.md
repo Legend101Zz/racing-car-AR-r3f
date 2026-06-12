@@ -86,3 +86,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 
 ### 2026-05-28
 - Validate the log line so the narrow case stops going through the wide path.
+
+### 2026-06-12
+- Audit the date formatting so the ordering holds across runs.
+- Simplify the read path so the reported count matches the count actually performed.
