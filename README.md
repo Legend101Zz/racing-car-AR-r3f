@@ -90,3 +90,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-06-12
 - Audit the date formatting so the ordering holds across runs.
 - Simplify the read path so the reported count matches the count actually performed.
+
+### 2026-06-13
+- Pin the cache key so the reported count matches the count actually performed.
+- Correct the environment variable so the ordering holds across runs.
