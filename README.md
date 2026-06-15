@@ -94,3 +94,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-06-13
 - Pin the cache key so the reported count matches the count actually performed.
 - Correct the environment variable so the ordering holds across runs.
+
+### 2026-06-15
+- Extend the request handler so the cost is paid once instead of once per page.
+- Land the timing guard so a stale cache cannot outlive its source.
