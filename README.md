@@ -98,3 +98,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 ### 2026-06-15
 - Extend the request handler so the cost is paid once instead of once per page.
 - Land the timing guard so a stale cache cannot outlive its source.
+
+### 2026-06-24
+- Guard the write path so the same input no longer produces two different results.
